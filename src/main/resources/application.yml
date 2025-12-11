@@ -1,0 +1,15 @@
+max:
+  bot:
+    access-token: ${MAX_ACCESS_TOKEN:change-me}
+    base-url: https://platform-api.max.ru
+    long-polling:
+      enabled: true
+      limit: 10
+      timeout-seconds: 30
+      error-backoff: 2s
+
+logging:
+  level:
+    root: INFO
+    com.example.maxdemo: INFO
+
